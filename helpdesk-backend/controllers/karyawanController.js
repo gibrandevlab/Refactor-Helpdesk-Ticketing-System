@@ -55,6 +55,8 @@ exports.getAll = async (req, res) => {
       nama: k.nama,
       alamat: k.alamat,
       jenisKelamin: k.jenis_kelamin,
+      id_departemen: k.id_departemen,
+      idDepartemen: k.id_departemen,
       departemen: k.id_departemen_departemen?.nama_departemen || null,
       bagian: k.id_bagian_bagian_departemen?.nama_bagian || null,
       jabatan: k.id_jabatan_jabatan?.nama_jabatan || null
