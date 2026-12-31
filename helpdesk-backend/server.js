@@ -62,9 +62,6 @@ const startServer = async () => {
     await sequelize.authenticate();
     console.log('✅ Berhasil terhubung ke database via Sequelize ORM');
 
-    require('./cron');
-    console.log('🕒 Cron job schedule preventive diaktifkan');
-
     app.listen(PORT, () => {
       console.log(`🚀 Server running on http://localhost:${PORT}`);
     });
